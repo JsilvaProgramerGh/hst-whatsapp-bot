@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HST Global Store | Admin Bot</title>
+    <link rel="stylesheet" href="/admin/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div>
+          <p class="eyebrow">HST Global Store</p>
+          <h1>Panel comercial</h1>
+          <p class="muted">Leads, cotizaciones y seguimiento del bot de WhatsApp.</p>
+        </div>
+        <div class="auth-box">
+          <label for="adminPassword">Contrasena admin</label>
+          <input id="adminPassword" type="password" placeholder="Ingresa tu contrasena" />
+          <button id="saveAdminPassword">Ingresar</button>
+          <button id="logoutBtn" class="secondary">Cerrar acceso</button>
+          <p id="authMessage" class="muted auth-message">El panel solicita contrasena antes de mostrar leads.</p>
+        </div>
+      </aside>
+
+      <main class="content">
+        <section class="hero">
+          <div>
+            <p class="eyebrow">Resumen diario</p>
+            <h2>Visibilidad rapida del embudo comercial</h2>
+          </div>
+          <div class="filters">
+            <select id="statusFilter">
+              <option value="todos">Todos los estados</option>
+              <option value="nuevo">Nuevo</option>
+              <option value="cotizado">Cotizado</option>
+              <option value="confirmado">Confirmado</option>
+              <option value="asesor">Asesor</option>
+              <option value="atendido">Atendido</option>
+            </select>
+            <button id="refreshBtn">Actualizar</button>
+          </div>
+        </section>
+
+        <section class="metrics-grid">
+          <article class="metric-card">
+            <span>Leads del dia</span>
+            <strong id="metricLeads">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>Cotizaciones</span>
+            <strong id="metricQuotes">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>Confirmados</span>
+            <strong id="metricConfirmed">0</strong>
+          </article>
+        </section>
+
+        <section class="grid">
+          <article class="panel">
+            <div class="panel-head">
+              <h3>Leads</h3>
+              <span id="leadCount">0 registros</span>
+            </div>
+            <div id="leadsTable" class="table-wrap"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <h3>Conversacion</h3>
+              <span id="selectedLeadLabel">Selecciona un lead</span>
+            </div>
+            <div id="conversationBox" class="conversation-box empty">Aqui veras el detalle del chat.</div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="/admin/app.js"></script>
+  </body>
+</html>

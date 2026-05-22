@@ -1,0 +1,36 @@
+{
+  "name": "hst-global-store-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "MVP profesional de bot para WhatsApp Business Cloud API de HST Global Store.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test tests/*.test.js",
+    "validate:env": "node scripts/validate-env.js",
+    "test:supabase": "node scripts/test-supabase.js",
+    "test:quote": "node scripts/test-quote.js",
+    "test:health": "node scripts/test-health.js",
+    "simulate:webhook": "node scripts/simulate-webhook.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "meta",
+    "supabase",
+    "hst-global-store",
+    "express"
+  ],
+  "author": "OpenAI Codex",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.8",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0"
+  }
+}
